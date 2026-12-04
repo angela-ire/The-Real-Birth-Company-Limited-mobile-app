@@ -37,9 +37,10 @@ class _WebViewExampleState extends State<WebViewExample> {
 
     controller
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..loadRequest(Uri.parse(widget.link.link));
+      ..loadRequest(Uri.parse(widget.link.key), );
         _controller = controller;
   }
+
 //Create log
   @override
   void dispose() {

@@ -12,6 +12,7 @@ import 'package:real_birth_app/views/journalPdfView.dart';
 import 'package:real_birth_app/views/pdfCreatorView.dart';
 import 'package:real_birth_app/views/pdfListView.dart';
 import 'package:real_birth_app/views/quizView.dart';
+import 'package:real_birth_app/views/teacherListView.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class Homepageview extends StatelessWidget{
@@ -228,6 +229,7 @@ class _Navigation extends State<Navigation>{
                 Flexible(child: ElevatedButton(onPressed: () => bagChecklist(), child: Text("Checklist"))),
                 
                 Flexible(child: ElevatedButton(onPressed: () => Get.to(Quizview(quizNum: 1, docName: "when-is-the-cord-clamped")), child: Text("Checklist"))),
+                Flexible(child: ElevatedButton(onPressed: () => Get.to(Teacherlistview()), child: Text("BUTTON"))),
               ]
               )
             ]
